@@ -1,0 +1,14 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/(auth)/sign-in/page": "/sign-in",
+  "/page": "/",
+  "/(auth)/sign-up/page": "/sign-up",
+  "/onboarding/page": "/onboarding",
+  "/(app)/dashboard/page": "/dashboard",
+  "/(app)/agents/page": "/agents",
+  "/(app)/predictions/page": "/predictions",
+  "/(app)/reports/page": "/reports",
+  "/(app)/predictions/[type]/page": "/predictions/[type]",
+  "/(app)/settings/page": "/settings",
+  "/(app)/timeline/page": "/timeline"
+}
